@@ -1,2 +1,9 @@
-# rp-gold-card-demo
-Standalone GitHub Pages preview of an interactive RP gold card
+# 天选金卡工坊
+
+每日人品金卡的独立静态样站。页面从链接片段读取展示数据，并在浏览器里生成卡面和拖动效果。打开样卡无需访问 QQ 或机器人的接口。
+
+[打开样卡](https://zhangnanpb268-svg.github.io/rp-gold-card-demo/)
+
+链接片段支持 `name`、`date`、`blessing` 和小尺寸 WebP `avatar`。头像用 URL 安全的 Base64 编码。链接可以转发，拿到链接的人也能看到其中的展示资料。这个公开仓库只托管页面、脚本、样式和许可证。
+
+此版本仅用于联调，页面会标注样卡，不能凭链接确认抽奖结果。
